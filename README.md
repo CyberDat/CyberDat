@@ -78,8 +78,9 @@ flowchart LR
     C --> D{"Approved<br/>by a human?"}
     D -- yes --> E["Published<br/>with its sources"]
     D -- no --> F["Rejected<br/>or rewritten"]
-    E ~~~ S["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]:::space
-    F ~~~ S
+    E ~~~ S1[" "]:::space
+    F ~~~ S1
+    S1 ~~~ S2[" "]:::space
     classDef space fill:transparent,stroke:transparent,color:transparent
 ```
 
