@@ -78,6 +78,9 @@ flowchart LR
     C --> D{"Approved<br/>by a human?"}
     D -- yes --> E["Published<br/>with its sources"]
     D -- no --> F["Rejected<br/>or rewritten"]
+    E ~~~ S["&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"]:::space
+    F ~~~ S
+    classDef space fill:transparent,stroke:transparent,color:transparent
 ```
 
 AI helps with the work and does not decide. The model runs on our own hardware, every story links to its sources, and nothing goes live without a person who approves it.
